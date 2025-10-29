@@ -1,0 +1,32 @@
+# Business Configurations (YAML for easy editing)
+# Follows Strategy Pattern - easy to swap/configure
+
+businesses:
+  luxe_salon:
+    name: "Luxe Salon & Spa"
+    phone: "(555) 123-4567"
+    website: "www.luxesalon.com"
+    hours: "Monday to Saturday, 10 AM to 7 PM (Closed Sundays)"
+    address: null
+    
+    services:
+      - name: "Haircuts"
+      - name: "Hair coloring"
+      - name: "Highlights"
+      - name: "Hair styling"
+      - name: "Hair treatments and conditioning"
+      - name: "Manicures"
+      - name: "Pedicures"
+      - name: "Facials"
+      - name: "Skincare treatments"
+      - name: "Waxing services"
+    
+    policies:
+      - "Customer satisfaction is our top priority"
+      - "We prioritize appointment bookings and complex requests"
+      - "Always provide accurate information"
+    
+    agent_personality: "warm, welcoming, and professional"
+    
+    escalation_message: "If you don't know the answer to a question, say: 'Let me check with my supervisor and get back to you. Can I have your phone number?'"
+  
